@@ -1,41 +1,95 @@
-# 👋 Olá! Eu sou Leonardo Nascimento  
+# 👋 Olá! Eu sou Leonardo Nascimento
 
-💻 Desenvolvedor Full Stack em formação  
-🚀 Focado na criação de aplicações web modernas, funcionais e inspiradas em projetos reais  
+💻 **Desenvolvedor Front-End | Full Stack em formação**
 
----
-
-## Sobre mim  
-
-Sou um desenvolvedor em constante evolução, atualmente focado no desenvolvimento Full Stack, criando aplicações web modernas utilizando HTML, CSS, JavaScript e React.  
-
-Venho desenvolvendo projetos práticos para aprimorar minhas habilidades em front-end, organização de interfaces, componentização, responsividade e experiência do usuário, enquanto continuo evoluindo meus conhecimentos para atuar também no back-end futuramente.  
-
-Meus projetos passam por etapas de planejamento e prototipação no Figma antes do desenvolvimento, buscando interfaces mais organizadas, funcionais e próximas de aplicações reais do mercado.  
-
-Busco minha primeira oportunidade como desenvolvedor para continuar evoluindo tecnicamente, ganhar experiência profissional e contribuir com soluções bem estruturadas e funcionais.  
+🚀 Desenvolvendo aplicações web modernas, responsivas e funcionais, com foco em boas práticas, componentização e experiência do usuário.
 
 ---
 
-## Tecnologias que utilizo  
+## 👨‍💻 Sobre mim
 
-<div style="display: inline_block">
-  <img align="center" alt="HTML" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-  <img align="center" alt="JavaScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-  <img align="center" alt="React" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-  <img align="center" alt="Git" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-  <img align="center" alt="GitHub" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+Sou formado em **Sistemas de Informação** e pós-graduado em **Engenharia de Software**. Atualmente, direciono meus estudos e projetos para o desenvolvimento web, com foco em **JavaScript e React**, enquanto amplio meus conhecimentos para evoluir como desenvolvedor Full Stack.
+
+Tenho experiência prática na criação de interfaces responsivas, componentes reutilizáveis, navegação entre páginas e funcionalidades interativas. Também utilizo o Figma no planejamento e na prototipação de interfaces, buscando aproximar meus projetos de cenários reais do mercado.
+
+Acredito que a evolução na programação acontece por meio da prática, da resolução de problemas e do aprendizado contínuo. Por isso, desenvolvo projetos próprios para consolidar meus conhecimentos e construir soluções cada vez melhores.
+
+**Objetivo:** conquistar oportunidades na área de desenvolvimento de software, contribuir com projetos reais e continuar evoluindo tecnicamente.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### Front-End
+<div>
+  <img alt="HTML5" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+  <img alt="CSS3" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+  <img alt="JavaScript" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+  <img alt="React" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+  <img alt="Styled Components" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/styledcomponents/styledcomponents-original.svg" />
+  <img alt="Vite" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" />
+</div>
+
+### Ferramentas
+<div>
+  <img alt="Git" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  <img alt="GitHub" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
+  <img alt="Figma" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
+  <img alt="VS Code" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
 </div>
 
 ---
 
-## Projetos em destaque  
+## 🚀 Projetos em destaque
 
-✈️ **Orbita — Plataforma de Viagens**  
-Aplicação SPA desenvolvida com React, utilizando React Router, componentização, navegação dinâmica e layouts inspirados em plataformas reais de turismo.  
+### 💻 Leo Codes — Portfólio de Desenvolvedor
 
-🛒 **Hortifruti Web**  
-Sistema web com carrinho de compras e finalização de pedidos via WhatsApp, focado em lógica JavaScript, manipulação de DOM e experiência do usuário.  
+Meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades e trajetória na programação.
 
-🚧 Novos projetos e funcionalidades sendo desenvolvidos continuamente.
+- **Tecnologias:** React, JavaScript, Styled Components e Vite.
+- **Destaques:** componentes reutilizáveis, responsividade, navegação por seções e formulário de contato.
+
+🔗 [Acessar projeto](https://leocodes-web.vercel.app) · [Ver repositório](https://github.com/leocodes-al/leocodes-web)
+
+### ✈️ Orbita — Plataforma de Viagens
+
+Aplicação SPA inspirada em plataformas de turismo, com foco na organização de interfaces, navegação dinâmica e experiência do usuário.
+
+- **Tecnologias:** React e React Router.
+- **Destaques:** componentização, navegação entre páginas e interface inspirada em plataformas reais de viagens.
+
+🔗 [Acessar projeto](https://orbita-viagens.vercel.app) · [Ver repositório](https://github.com/leocodes-al/orbita-project)
+
+### 🛒 Hortifruti Web — Carrinho de Compras
+
+Aplicação web de hortifruti com carrinho de compras funcional e finalização de pedidos via WhatsApp, simulando um fluxo real de compra.
+
+- **Tecnologias:** HTML, CSS e JavaScript.
+- **Destaques:** gerenciamento do carrinho, armazenamento local com LocalStorage e integração com WhatsApp.
+
+🔗 [Acessar projeto](https://hortifruti-web.vercel.app/) · [Ver repositório](https://github.com/leocodes-al/hortifruti-web)
+
+---
+
+## 📚 Aprendizado contínuo
+
+Atualmente, estou aprofundando meus conhecimentos em:
+
+- JavaScript e conceitos avançados da linguagem.
+- TypeScript e tipagem estática.
+- React e desenvolvimento de interfaces.
+- Integração com APIs e processamento assíncrono.
+- Fundamentos de Back-End para evoluir na jornada Full Stack.
+
+---
+
+## 📫 Vamos nos conectar?
+
+Estou aberto a oportunidades profissionais, colaborações e projetos que contribuam para meu crescimento como desenvolvedor.
+
+-  [LinkedIn](https://www.linkedin.com/)
+-  [GitHub](https://github.com/leocodes-al)
+-  [Instagram](https://www.instagram.com/_leocodes/)
+-  [Portfólio](https://leocodes-web.vercel.app)
+
+---
