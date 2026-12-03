@@ -1,26 +1,19 @@
 # 👋 Olá! Eu sou Leonardo Nascimento
 
-💻 **Desenvolvedor Front-End | Full Stack em formação**
-
-🚀 Desenvolvendo aplicações web modernas, responsivas e funcionais, com foco em boas práticas, componentização e experiência do usuário.
-
----
+**Desenvolvedor Front-End | Full Stack em formação**
 
 ## 👨‍💻 Sobre mim
 
-Sou formado em **Sistemas de Informação** e pós-graduado em **Engenharia de Software**. Atualmente, direciono meus estudos e projetos para o desenvolvimento web, com foco em **JavaScript e React**, enquanto amplio meus conhecimentos para evoluir como desenvolvedor Full Stack.
+Sou formado em **Sistemas de Informação** e pós-graduado em **Engenharia de Software**. Nos meus projetos, uso **JavaScript e React** para criar interfaces responsivas e componentes reutilizáveis. Também uso o Figma para planejar telas antes de começar a implementar.
 
-Tenho experiência prática na criação de interfaces responsivas, componentes reutilizáveis, navegação entre páginas e funcionalidades interativas. Também utilizo o Figma no planejamento e na prototipação de interfaces, buscando aproximar meus projetos de cenários reais do mercado.
-
-Acredito que a evolução na programação acontece por meio da prática, da resolução de problemas e do aprendizado contínuo. Por isso, desenvolvo projetos próprios para consolidar meus conhecimentos e construir soluções cada vez melhores.
-
-**Objetivo:** conquistar oportunidades na área de desenvolvimento de software, contribuir com projetos reais e continuar evoluindo tecnicamente.
+Estou ampliando minha experiência no back-end com o **RecipeBook**, uma API de receitas que desenvolvi com Node.js e Express. Atualmente, estudo TypeScript e busco minha primeira oportunidade como desenvolvedor.
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
 ### Front-End
+
 <div>
   <img alt="HTML5" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
   <img alt="CSS3" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
@@ -30,7 +23,17 @@ Acredito que a evolução na programação acontece por meio da prática, da res
   <img alt="Vite" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" />
 </div>
 
+### Back-End
+
+<div>
+  <img alt="Node.js" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+  <img alt="Express" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" />
+  <img alt="Prisma" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" />
+  <img alt="MongoDB" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
+</div>
+
 ### Ferramentas
+
 <div>
   <img alt="Git" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
   <img alt="GitHub" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
@@ -42,54 +45,45 @@ Acredito que a evolução na programação acontece por meio da prática, da res
 
 ## 🚀 Projetos em destaque
 
-### 💻 Leo Codes — Portfólio de Desenvolvedor
+### 💻 Leo Codes | Portfólio de desenvolvedor
 
-Meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades e trajetória na programação.
+Meu portfólio reúne meus projetos e minha trajetória na programação. Desenvolvi a interface com React e styled-components, com componentes reutilizáveis e layout responsivo.
 
-- **Tecnologias:** React, JavaScript, Styled Components e Vite.
-- **Destaques:** componentes reutilizáveis, responsividade, navegação por seções e formulário de contato.
+**Tecnologias:** React, JavaScript, styled-components e Vite.
 
-🔗 [Acessar projeto](https://leocodes-web.vercel.app) · [Ver repositório](https://github.com/leocodes-al/leocodes-web)
+[Abrir portfólio](https://leocodesdev.vercel.app/) · [Ver repositório](https://github.com/leocodes-al/leocodes-web)
 
-### ✈️ Orbita — Plataforma de Viagens
+### ✈️ Órbita | Plataforma de viagens
 
-Aplicação SPA inspirada em plataformas de turismo, com foco na organização de interfaces, navegação dinâmica e experiência do usuário.
+Aplicação inspirada em plataformas de turismo, com páginas de hospedagens e pacotes. Usei React Router para organizar a navegação entre as telas.
 
-- **Tecnologias:** React e React Router.
-- **Destaques:** componentização, navegação entre páginas e interface inspirada em plataformas reais de viagens.
+**Tecnologias:** React e React Router.
 
-🔗 [Acessar projeto](https://orbita-viagens.vercel.app) · [Ver repositório](https://github.com/leocodes-al/orbita-project)
+[Ver demonstração](https://orbita-viagens.vercel.app/) · [Ver repositório](https://github.com/leocodes-al/orbita-project)
 
-### 🛒 Hortifruti Web — Carrinho de Compras
+### 🛒 HortiFruti Web | Carrinho de compras
 
-Aplicação web de hortifruti com carrinho de compras funcional e finalização de pedidos via WhatsApp, simulando um fluxo real de compra.
+Catálogo responsivo com carrinho salvo no navegador e envio do resumo do pedido pelo WhatsApp, simulando um fluxo de compra.
 
-- **Tecnologias:** HTML, CSS e JavaScript.
-- **Destaques:** gerenciamento do carrinho, armazenamento local com LocalStorage e integração com WhatsApp.
+**Tecnologias:** HTML, CSS, JavaScript e `localStorage`.
 
-🔗 [Acessar projeto](https://hortifruti-web.vercel.app/) · [Ver repositório](https://github.com/leocodes-al/hortifruti-web)
+[Ver demonstração](https://hortifrutiweb.vercel.app/) · [Ver repositório](https://github.com/leocodes-al/hortifruti-web)
+
+### 🍽️ RecipeBook | API de receitas
+
+API REST que busca receitas na TheMealDB e permite salvar favoritos no MongoDB. No projeto, organizei a lógica em rotas, controllers e services e tratei tentativas de salvar favoritos duplicados.
+
+**Tecnologias:** Node.js, Express, Prisma, MongoDB e Axios.
 
 ---
 
 ## 📚 Aprendizado contínuo
 
-Atualmente, estou aprofundando meus conhecimentos em:
-
-- JavaScript e conceitos avançados da linguagem.
-- TypeScript e tipagem estática.
-- React e desenvolvimento de interfaces.
-- Integração com APIs e processamento assíncrono.
-- Fundamentos de Back-End para evoluir na jornada Full Stack.
+- TypeScript: tipagem estática aplicada ao desenvolvimento web.
+- Back-end: validação de dados, tratamento de erros e integração com APIs REST.
 
 ---
 
-## 📫 Vamos nos conectar?
+## 📫 Contato
 
-Estou aberto a oportunidades profissionais, colaborações e projetos que contribuam para meu crescimento como desenvolvedor.
-
--  [LinkedIn](https://www.linkedin.com/)
--  [GitHub](https://github.com/leocodes-al)
--  [Instagram](https://www.instagram.com/_leocodes/)
--  [Portfólio](https://leocodes-web.vercel.app)
-
----
+[LinkedIn](https://www.linkedin.com/in/leonardo-nascimento10/) · [Instagram](https://www.instagram.com/_leocodes/) · [Portfólio](https://leocodesdev.vercel.app/)
